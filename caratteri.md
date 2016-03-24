@@ -13,4 +13,4 @@ n<sub>0</sub>
 
 O(n<sup>2</sup>)
 
-Una frase fuori luogo. <small>**Nota:** andrebbe spostata altrove.</small>
+Una frase fuori luogo. <span style="font-size:9px">**Nota:** andrebbe spostata altrove.</span>
