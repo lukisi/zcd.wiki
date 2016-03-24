@@ -12,7 +12,7 @@ Esempio di liste annidate
    possiamo simulare un secondo paragrafo nel primo
    punto della lista.
 
- 1. Questo è il secondo punto di livello 1.<br>
+ 1. Questo è il secondo punto di livello 1.  
    Ora provo a inserire un elenco di oggetti in questo
    punto. Vorrei dopo l'elenco poter continuare con
    la trattazione del secondo punto. Il lettore cioè
