@@ -6,21 +6,25 @@ Esempio di liste annidate
     Sebbene nel file .md posso andare a capo, e indentare
     per la leggibilità tutto questo rimane nel primo
     paragrafo di questo punto.<br>
-    Inserendo un tag <​br​> (nel file sorgente tra il
-    minore e la keyword ho inserito un carattere "ZERO
-    WIDTH SPACE" per visualizzare il tag nell'output)
+    Inserendo un tag `<br>` (nel file sorgente usando il backtick
+    faccio in modo che qui il tag non venga
+    interpretato ma appaia nel documento come `codice`)
     possiamo simulare un secondo paragrafo nel primo
     punto della lista.
 
 1.  Questo è il secondo punto di livello 1.  
+    Un altro modo per andare a capo nel documento è
+    andare a capo nel sorgente dopo aver lasciato due
+    spazi alla fine della riga.  
     Ora provo a inserire un elenco di oggetti in questo
     punto. Vorrei dopo l'elenco poter continuare con
     la trattazione del secondo punto. Il lettore cioè
     dovrebbe intuire che sto riprendendo il secondo punto
     e non pensare ad un terzo punto.
-    *   oggetto 1.
-    *   oggetto 2.
-    *   oggetto 3.
+
+    -   oggetto 1.
+    -   oggetto 2.
+    -   oggetto 3.
 
     Eccomi a proseguire il secondo punto.
 
@@ -30,6 +34,7 @@ Esempio di liste annidate
     1.  Questo è il primo punto di una lista di livello 2
         connessa al terzo punto della lista di livello 1.<br>
         Ora provo un elenco dentro il primo punto.
+
         *   oggetto 1.
         *   oggetto 2.
         *   oggetto 3.
